@@ -1,0 +1,32 @@
+Simulated measurement of a 2.0 point true difference at 20% accuracy
+training seed spread: 1.5 points, 4000 trials each
+
+benchmark               items    k    1 seed       3       5      10
+--------------------------------------------------------------------
+AIME 2024                  30   32   58.3%   64.7%   69.4%   74.7%
+AIME 2025                  30   32   58.3%   64.7%   69.4%   74.7%
+GPQA Diamond              198    1   65.5%   77.1%   84.2%   92.0%
+HumanEval                 164    1   65.8%   75.7%   82.5%   89.4%
+MATH-500                  500    1   73.0%   85.0%   91.4%   97.3%
+SWE-bench Verified        500    1   72.1%   85.2%   90.6%   96.8%
+GSM8K                    1319    1   77.2%   90.1%   95.2%   99.4%
+MMLU                    14042    1   81.4%   94.7%   97.6%  100.0%
+
+
+Seeds required for a 95% chance of the right ordering
+benchmark                 2.0 pt gap    5.0 pt gap
+--------------------------------------------------
+AIME 2024                       > 64            16
+AIME 2025                       > 64            16
+GPQA Diamond                      16             4
+HumanEval                         16             4
+MATH-500                           8             2
+SWE-bench Verified                 8             2
+GSM8K                              8             1
+MMLU                               4             1
+
+
+Smallest gap a single run can resolve at 95%
+benchmark               sigma=0.5pt     1.5pt     3.0pt
+--------------------------------------------------------
+AIME 2024                   16.5 pt   17.0 pt   18.0 pt
